@@ -1,4 +1,5 @@
 import os
+import secrets
 import sys
 from datetime import timedelta
 # DON'T CHANGE THIS !!!
@@ -17,7 +18,8 @@ app = Flask(__name__, static_folder=os.path.join(os.path.dirname(__file__), 'sta
 app.config['SECRET_KEY'] = 'asdf#FGSgvasgf$5$WGT'
 
 # Initialize CORS
-CORS(app, origins="*", allow_headers=["Content-Type", "Authorization"])
+allowed_origins = [o.strip() for o in os.environ.get('ALLOWED_ORIGINS', 'http://localhost:5173,http://localhost:3000').split(',') if o.strip()]
+CORS(app, origins=allowed_origins, allow_headers=["Content-Type", "Authorization"])
 
 # Register blueprints
 app.register_blueprint(user_bp, url_prefix='/api')
@@ -65,5 +67,5 @@ def handle_unauthorized(e):
     return {"error": "Unauthorized access"}, 401
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000, debug=True)
+    app.run(host='0.0.0.0', port=int(os.environ.get('PORT', '5000')), debug=os.environ.get('FLASK_DEBUG', 'false').lower() == 'true')
 

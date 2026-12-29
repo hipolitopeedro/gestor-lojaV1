@@ -3,7 +3,7 @@
 O **LuPA** (*Lucro e Performance em Análise*) é um sistema web completo de gestão financeira para pequenas e médias empresas (PMEs), desenvolvido como MVP funcional com suporte a análise de fluxo de caixa, conciliação de taxas de maquininha/cartão, contas a pagar/receber, geração de relatórios executivos em PDF e diagnóstico financeiro assistido por IA.
 
 > **Demo Online Interativa (GitHub Pages):** [https://hipolitopeedro.github.io/gestor-lojaV1/](https://hipolitopeedro.github.io/gestor-lojaV1/)
-> *(Pré-carregado com dados realistas de demonstração — todas as alterações ficam salvas localmente no navegador e podem ser redefinidas a qualquer momento pelo botão **"Restaurar Demo"** no topo do Dashboard).*
+> *(Pré-carregado com dados realistas de demonstração: todas as alterações ficam salvas localmente no navegador e podem ser redefinidas a qualquer momento pelo botão **"Restaurar Demo"** no topo do Dashboard).*
 
 ---
 
